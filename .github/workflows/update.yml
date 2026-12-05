@@ -22,7 +22,7 @@ jobs:
         run: scripts/update-workroom.sh
       - name: Commit a change
         run: |
-          git add Formula
+          git add -A
           if git diff --cached --quiet; then
             echo "nothing changed"
             exit 0

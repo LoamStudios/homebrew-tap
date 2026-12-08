@@ -2,14 +2,14 @@
 class Workroom < Formula
   desc "Command-line client for Workroom"
   homepage "https://wkrm.ai"
-  version "0.1.0"
+  version "0.2.1"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://downloads.wkrm.ai/workroom-cli/0.1.0/workroom-cli-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "09b6891c5ffa0ef89c6fe0e4e36c0538fc41f6a135e5d95ae2373c7d1005e1bc"
+      url "https://downloads.wkrm.ai/workroom-cli/0.2.1/workroom-cli-0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "3b190f21d3c44ccd48668b3dd1ae79cd9cb5877ae469df492eed8c90f6c98850"
     end
   end
 
@@ -17,8 +17,8 @@ class Workroom < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://downloads.wkrm.ai/workroom-cli/0.1.0/workroom-cli-0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "735d684519e5171035f9dc922fe39ba67135b2707f8fc07423b12639eb379383"
+      url "https://downloads.wkrm.ai/workroom-cli/0.2.1/workroom-cli-0.2.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "7c5f9e546bb24d0a7f2a326452b81a567a329e892d81aa4d7ead88aaab3ef733"
     end
   end
 
